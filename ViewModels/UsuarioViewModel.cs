@@ -53,7 +53,7 @@ namespace AppBindingCommands.ViewModels
                 OnPropertyChanged(nameof(DisplayMessage));
             }                     
         }
-
+        //
         public ICommand ShowMessageCommand { get; }
 
         public void ShowMessage()
